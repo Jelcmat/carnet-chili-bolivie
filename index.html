@@ -9,16 +9,16 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
 /* Quatre aplats, un par région : la ville, la terre d'Atacama, l'horizon du Salar, la nuit du retour */
-:root{--jaune:#f8b912;--nuit:#1c2435;--encre:#24140d}
-[data-r=santiago]{--fond:#4b566d;--sombre:#343d50;--texte:#fff;--lien:var(--jaune);--cta:var(--jaune);--ctat:var(--encre)}
-[data-r=atacama]{--fond:#7a3c24;--sombre:#592817;--texte:#fff;--lien:var(--jaune);--cta:var(--jaune);--ctat:var(--encre)}
-[data-r=bolivie]{--fond:#f1c8a3;--sombre:#e0aa7c;--texte:var(--encre);--lien:#a04a1e;--cta:var(--encre);--ctat:#fff}
-[data-r=retour]{--fond:#1c2435;--sombre:#111726;--texte:#fff;--lien:var(--jaune);--cta:var(--jaune);--ctat:var(--encre)}
+:root{--clair:#9dbbe0;--nuit:#1c2435;--encre:#24140d}
+[data-r=santiago]{--fond:#4b566d;--sombre:#343d50;--texte:#fff;--lien:#b5d0ec;--cta:#b5d0ec;--ctat:#1c2435}
+[data-r=atacama]{--fond:#7a3c24;--sombre:#592817;--texte:#fff;--lien:#e3a38c;--cta:#e3a38c;--ctat:#3a170b}
+[data-r=bolivie]{--fond:#f1c8a3;--sombre:#e0aa7c;--texte:var(--encre);--lien:#7d3514;--cta:#7d3514;--ctat:#fff}
+[data-r=retour]{--fond:#1c2435;--sombre:#111726;--texte:#fff;--lien:var(--clair);--cta:var(--clair);--ctat:#111726}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;color-scheme:light;background:var(--nuit);color:#fff;font:18px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,h4,p{margin:0}h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
 img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-:focus-visible{outline:3px solid var(--jaune);outline-offset:3px}
+:focus-visible{outline:3px solid var(--cta,var(--clair));outline-offset:3px}
 .g{padding-inline:max(5vw,18px)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -34,7 +34,7 @@ img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inher
 .belles .tout{max-width:300px;background:var(--encre);color:#fff;margin-top:20px}
 .une nav{margin-top:auto;padding-bottom:20px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;color:#fff}
 .une nav a{display:block;min-height:56px;padding-top:10px;border-top:3px solid #fff;text-decoration:none;font-weight:800;line-height:1.2}
-.une nav a:hover{border-color:var(--jaune)}.une nav span{display:block;font-weight:400;font-size:15px}
+.une nav a:hover{border-color:var(--clair)}.une nav span{display:block;font-weight:400;font-size:15px}
 @media(max-width:640px){.une nav{grid-template-columns:repeat(6,minmax(0,1fr))}.une nav a{grid-column:span 2}.une nav a:nth-child(n+4){grid-column:span 3}}
 </style>
 <section class="une" id="haut">
@@ -277,12 +277,12 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-wi
 .pan img{height:100%;width:auto;max-width:none;margin:auto;flex:none}
 .petit .pan img{height:auto;width:min(100%,700px);max-height:100%;object-fit:contain}
 #coupe{display:none;margin:auto;flex:none;background-repeat:no-repeat}
-.coupe #coupe{display:block}.coupe #grande{display:none}#voir{display:contents}#voir[href]{cursor:zoom-in}.bas .gp[hidden]{display:none}.bas .gp{display:flex;align-items:center;justify-content:center;min-height:50px;margin-top:10px;border:2px solid var(--jaune);border-radius:6px;font-weight:700;text-decoration:none}.bas .gp:hover{text-decoration:underline}
+.coupe #coupe{display:block}.coupe #grande{display:none}#voir{display:contents}#voir[href]{cursor:zoom-in}.bas .gp[hidden]{display:none}.bas .gp{display:flex;align-items:center;justify-content:center;min-height:50px;margin-top:10px;border:2px solid var(--clair);border-radius:6px;font-weight:700;text-decoration:none}.bas .gp:hover{text-decoration:underline}
 .bas{padding:12px max(12px,calc(50vw - 260px)) 16px;text-align:center}
 .bas p{font-weight:800;line-height:1.3}.bas small{font-size:16px}
 .bas div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .bas button{min-height:50px;padding:4px 10px;background:#2a3550;border-radius:6px;font-weight:600}
-.bas #journal{background:var(--jaune);color:var(--encre)}.bas button:hover{text-decoration:underline}
+.bas #journal{background:var(--clair);color:#111726}.bas button:hover{text-decoration:underline}
 </style>
 <dialog id="galerie" aria-labelledby="gtitre">
   <div class="tete g"><button data-fin>Retour au journal</button></div>
